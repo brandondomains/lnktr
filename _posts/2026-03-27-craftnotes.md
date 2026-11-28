@@ -6,25 +6,13 @@ profile_pic: https://avatars.githubusercontent.com/u/154399305?s=200&v=4
 intro: 'Use the following links to find our work:'
 links:
 - label: Official Website
-  url: https://www.brandonhimpfen.com/craftnotes/
+  url: https://craftnotes.org/
 - label: GitHub
   url: https://github.com/craftnotes
 socials:
   enabled: true
   intro: 'Connect with us at:'
   items:
-  - icon: inbox
-    url: https://awesomelists.substack.com/
-    label: Inbox
-  - icon: twitter
-    url: https://twitter.com/awelist
-    label: Twitter
-  - icon: instagram
-    url: https://www.instagram.com/brandonhimpfen/
-    label: Instagram
-  - icon: facebook
-    url: https://www.facebook.com/awesomelists
-    label: Facebook
   - icon: github
     url: https://github.com/craftnotes
     label: Github
