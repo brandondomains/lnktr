@@ -2,7 +2,7 @@
 title: CraftNotes
 layout: profile
 bg_img: /assets/images/wallpaper-16.jpg
-profile_pic: https://avatars.githubusercontent.com/u/154399305?s=200&v=4
+profile_pic: https://craftnotes.org/assets/images/logo.svg
 intro: 'Use the following links to find our work:'
 links:
 - label: Official Website
